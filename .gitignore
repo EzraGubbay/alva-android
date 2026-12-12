@@ -1,0 +1,19 @@
+# Secrets: never commit
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+captures/
+.kotlin/
+*.apk
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
